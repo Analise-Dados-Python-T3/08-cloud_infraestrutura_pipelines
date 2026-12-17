@@ -1,0 +1,9 @@
+id_venda,data,produto,categoria,quantidade,valor_unitario
+9,2026-02-02,Notebook,Informatica,2,3500.00
+10,2026-02-05,Mouse,Perifericos,8,80.00
+11,2026-02-08,Monitor,Informatica,3,1200.00
+12,2026-02-10,Teclado,Perifericos,5,150.00
+13,2026-02-12,Headset,Perifericos,3,250.00
+14,2026-02-15,Notebook,Informatica,1,3500.00
+15,2026-02-20,Mouse,Perifericos,6,80.00
+16,2026-02-25,Monitor,Informatica,2,1200.00

@@ -1,0 +1,11 @@
+2026-12-09 00:58:40,668 - INFO - ====================================
+2026-12-09 00:58:40,669 - INFO - INICIANDO AUTOMACAO DE VENDAS
+2026-12-09 00:58:40,669 - INFO - ====================================
+2026-12-09 00:58:40,671 - INFO - Arquivos encontrados: 2
+2026-12-09 00:58:40,672 - INFO - Lendo arquivo: vendas_fevereiro.csv
+2026-12-09 00:58:40,677 - INFO - Lendo arquivo: vendas_janeiro.csv
+2026-12-09 00:58:40,681 - INFO - Total de registros: 16
+2026-12-09 00:58:40,685 - INFO - Transformação dos dados concluída.
+2026-12-09 00:58:40,692 - INFO - Indicadores calculados.
+2026-12-09 00:58:40,702 - INFO - Relatórios exportados com sucesso.
+2026-12-09 00:58:40,705 - INFO - AUTOMACAO FINALIZADA COM SUCESSO.

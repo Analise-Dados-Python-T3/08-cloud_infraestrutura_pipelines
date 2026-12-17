@@ -1,0 +1,17 @@
+services:
+
+  automacao-vendas:
+
+    # Imagem que será utilizada
+    build: .
+
+    # Nome do container
+    container_name: automacao-vendas
+
+    # Compartilhamento de volumes
+    volumes: 
+      - ./data:/app/data:ro
+      - ./output:/app/output
+
+    # Política de reinicialização
+    restart: "no"
