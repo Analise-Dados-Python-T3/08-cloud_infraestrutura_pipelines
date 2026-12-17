@@ -1,0 +1,10 @@
+services:
+  biblioteca-etl:
+    build: .
+    container_name: biblioteca-python-aws
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    restart: "no"

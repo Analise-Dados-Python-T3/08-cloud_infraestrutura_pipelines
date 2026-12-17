@@ -1,0 +1,15 @@
+id_livro,titulo,autor,categoria,ano_publicacao,faixa_antiguididade,paginas,status
+1,"Dom Casmurro","Machado de Assis",Romance,1899,Antigo,256,Disponível
+2,"O Hobbit","J.R.R. Tolkien",Fantasia,1937,Antigo,310,Disponível
+3,"Clean Code","Robert Martin",Tecnologia,2008,Recente,431,Disponível
+4,1984,"George Orwell",Ficção,1949,Antigo,328,Emprestado
+6,"Python Fluente","Luciano Ramalho",Tecnologia,2015,Recente,792,Disponível
+7,"A Revolução dos Bichos","George Orwell",Ficção,1945,Antigo,0,Disponível
+8,"O Pequeno Príncipe","Antoine de Saint-Exupéry",Infantil,1943,Antigo,96,Emprestado
+9,Algoritmos,"Não informado",Tecnologia,2020,Recente,350,Disponível
+10,"SQL para Iniciantes","João Silva",Tecnologia,2022,Recente,220,"Não informado"
+11,"O Apanhador no Campo de Centeio","J. D. Salinger",Literatura,1951,Clássico,277,Disponível
+12,"Cem Anos de Solidão","Gabriel García Márquez",Literatura,1967,Clássico,417,Disponível
+13,"A Mão Esquerda da Escuridão","Ursula K. Le Guin","Ficção Científica",1969,Clássico,304,Emprestado
+14,"O Arquivista das Marés","Henrique Valença","Ficção Histórica",2024,Recente,312,Disponível
+15,"Algoritmos do Silêncio","Camila Tavares","Ficção Científica",2025,Recente,268,Disponível
